@@ -1,46 +1,45 @@
-# Awesome-Cross-Border-Contractor-Payments
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cross-Border Contractor Payments Banner" width="100%"/>
+</p>
 
-## Top Cross-Border Contractor Payments Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/>
+  <img src="https://img.shields.io/badge/Last%20Updated-December%202026-blue?style=flat-square" alt="Last Updated"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🌍 Awesome Cross-Border Contractor Payments
 
+> **Curated List of SaaS Platforms & Open-Source GitHub Projects for Global Contractor Onboarding, Multi-Currency Mass Payouts, W-8BEN / W-9 & 1099-NEC Tax Compliance, Contractor Invoicing, and FX Settlement.**
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+This repository tracks the leading **SaaS platforms** and **open-source projects** for **Cross-Border Contractor Payments** and **global workforce payouts**. These tools help finance, HR, and engineering teams onboard international freelancers and independent contractors across 150+ countries, generate compliant localized agreements, collect tax forms (W-8BEN, W-8BEN-E, W-9, 1099-NEC), automate invoice approvals, and disburse multi-currency payouts via SWIFT, SEPA, ACH, local bank rails, and stablecoins.
 
-*Focused on Global Contractor Onboarding, Multi-Currency Mass Payouts, W-8BEN / W-9 & Tax Compliance, Contractor Invoicing & FX Settlement*  
-
-**Last updated: December 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Cross-Border Contractor Payments**. These tools onboard international freelancers and independent contractors across 150+ countries, generate compliant localized agreements, collect tax forms (W-8BEN, W-8BEN-E, W-9, 1099-NEC), automate invoice approvals, and disburse multi-currency payouts via SWIFT, SEPA, ACH, local bank rails, and stablecoins.
-
-
-
-**Examples** include Gusto International Contractor Payments, Deel, Remote, Oyster, Plane, Papaya Global, Wise Business, Tipalti, Payoneer, and Multiplier (the category leaders). 
-
-
-
-**Open-source emphasis**: Dedicated open-source global-treasury-only platforms are uncommon due to banking, money-transmitter, and FX licensing regulations; therefore, this section is heavily expanded with open-source multi-currency payout & ledger engines (`Formance Ledger`, `Mojaloop`, `Apache Fineract`, `TigerBeetle`), open-source contractor invoicing & ERP portals (`ERPNext`, `Odoo`, `Invoice Ninja`, `Akaunting`), automated tax-form & contract generators (`Docassemble`, `Carbone`), and ISO 20022 / SEPA payment file generators needed to build sovereign cross-border contractor payout stacks.
-
-
+**Open-source emphasis**: Dedicated open-source global-treasury-only platforms are uncommon due to banking, money-transmitter, and FX licensing regulations; therefore, the open-source section highlights multi-currency payout & ledger engines (`Formance Ledger`, `Mojaloop`, `Apache Fineract`, `TigerBeetle`), payment orchestration (`Hyperswitch`), workflow automation (`n8n`), contractor invoicing & ERP portals (`ERPNext`, `Odoo`, `Invoice Ninja`, `Akaunting`), and compliance/BI tooling (`Docassemble`, `Budibase`, `Paperless-ngx`, `Apache Superset`, `Metabase`) needed to build sovereign cross-border contractor payout stacks.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [☕ Support](#-support)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+Global cross-border B2B and contractor payments represent a multi-trillion-dollar annual payment volume, with the dedicated global payroll, Employer of Record (EOR), and contractor management SaaS segment estimated at **$15B+ annually** and growing rapidly alongside remote-first hiring. The sector is **moderately fragmented**: a handful of well-funded leaders (such as Deel, Wise, Gusto, Tipalti, and Remote) capture significant mid-market and enterprise share, while dozens of regional, vertical, and stablecoin-rail challengers compete on local payout corridors and FX pricing.
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## 💼 SaaS/Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,150 +54,98 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Multiplier](https://usemultiplier.com)** | Global employment and freelance payment platform offering automated multi-currency contractor payouts, IP protection clauses, and local labor compliance. | **$40/contractor/mo** (billed annually); $400/contractor/mo (COR) | No free tier or self-serve free trial; live product demo with sales specialist only | **~$400M** est. valuation ($180M+ est. ARR) |
 | **[Plane (formerly Pilot.co)](https://plane.com)** | Global payroll, contractor payment, and HR platform built for remote teams hiring international contractors with automated tax forms and flat-fee FX transfers. | **$39/active contractor/mo** ($0 for inactive months); $19/mo (US employees) | **Free forever** core HRIS ($0/person); no self-serve payroll trial (interactive sandbox & demo) | **Undisclosed** (VC-backed by YC, Innovation Nest) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.
 
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Source-available workflow automation platform ideal for orchestrating automated contractor onboarding, W-8/W-9 reminders, invoice approvals, and Wise/Stripe Connect batch payouts.
 
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Enterprise-grade open-source BI and data visualization platform for tracking global contractor spend by country, FX spread costs, and 1099/withholding thresholds.
 
-- **[ERPNext (Frappe HR, Buying & Multi-Currency Accounting)](https://github.com)**  
-
-  Full-featured open-source ERP supporting international contractor supplier profiles, multi-currency purchase invoices, withholding tax (TDS/1099), and batch payment orders.
-
-
-
-- **[Odoo (Accounting, Expenses & Batch Payments)](https://github.com)**  
-
+- **[Odoo (Accounting, Expenses & Batch Payments)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite offering multi-currency vendor bill approvals, automated FX gain/loss journals, and ISO 20022 / SEPA XML batch payout generation.
 
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  Fast, open-source analytics and SQL dashboarding tool for monitoring cross-border contractor payout volumes, currency exposure, and departmental budgets.
 
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+  Community-maintained document management system for OCR indexing and archiving signed contractor MSAs, W-8BEN/W-9 tax forms, and foreign tax residency certificates.
 
-- **[Invoice Ninja](https://github.com)**  
+- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+  High-performance open-source payment switch and orchestration engine supporting multi-processor routing, global payout rails, and unified settlement reconciliation.
 
-  Open-source invoicing, time-tracking, and client/vendor portal platform supporting multi-currency contractor billing, recurring retainers, and payment gateway integrations.
+- **[ERPNext (Frappe HR, Buying & Multi-Currency Accounting)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Full-featured open-source ERP supporting international contractor supplier profiles, multi-currency purchase invoices, withholding tax (TDS/1099), and batch payment orders.
 
+- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+  Open-source low-code platform for building custom internal contractor portals, invoice submission workflows, and IBAN/SWIFT validation dashboards.
 
-
-- **[Akaunting](https://github.com)**  
-
-  Free, open-source online accounting software featuring multi-currency vendor bills, live exchange-rate tracking, contractor payment scheduling, and expense reports.
-
-
-
-- **[Formance Ledger](https://github.com)**  
-
-  Open-source programmable financial ledger engineered for orchestrating multi-currency contractor wallets, escrow holds, FX conversions, and automated payout splits.
-
-
-
-- **[Apache Fineract](https://github.com)**  
-
-  Mature open-source core banking and financial ledger platform supporting multi-currency accounts, automated fee schedules, and cross-border payment orchestration.
-
-
-
-- **[Mojaloop](https://github.com)**  
-
-  Open-source real-time interoperable payment switch designed for instant, low-cost cross-border and domestic clearing across financial institutions and mobile money wallets.
-
-
-
-- **[TigerBeetle](https://github.com)**  
-
+- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   High-performance, mission-critical distributed financial accounting database built for double-entry ledger clearing and high-volume mass payout settlement.
 
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+  Open-source invoicing, time-tracking, and client/vendor portal platform supporting multi-currency contractor billing, recurring retainers, and payment gateway integrations.
 
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Free, open-source online accounting software featuring multi-currency vendor bills, live exchange-rate tracking, contractor payment scheduling, and expense reports.
 
-- **[Hyperswitch (Juspay)](https://github.com)**  
+- **[Beancount](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+  Plain-text, double-entry accounting system ideal for Git-versioned multi-currency contractor ledgers with exact FX cost-basis tracking.
 
-  Fast, open-source payment switch written in Rust providing unified API routing across global payment processors, payout rails, and multi-currency settlement flows.
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+  Open-source subscription billing and payments platform with multi-currency invoicing, automated retries, and extensible payment gateway plugins.
 
+- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+  Cross-platform plain-text accounting tool for tracking multi-currency contractor payouts, FX conversions, and tax-deductible expenses.
 
+- **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
+  Mature open-source core banking and financial ledger platform supporting multi-currency accounts, automated fee schedules, and cross-border payment orchestration.
 
-- **[Kill Bill](https://github.com)**  
+- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+  Open-source programmable financial ledger engineered for orchestrating multi-currency contractor wallets, escrow holds, FX conversions, and automated payout splits.
 
-  Open-source recurring billing and payments orchestration platform adaptable for managing recurring monthly contractor retainers and multi-currency payout triggers.
+- **[Docassemble](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+  Open-source expert system for guided interviews and document assembly—ideal for generating localized contractor agreements, MSAs, and W-8BEN/W-9 tax forms.
 
-
-
-- **[Docassemble](https://github.com)**  
-
-  Open-source guided interview and document assembly engine ideal for building interactive W-8BEN / W-9 tax questionnaires and localized independent contractor agreements.
-
-
-
-- **[Carbone](https://github.com)**  
-
-  Template-based open-source document generator converting JSON contractor payout records into compliant PDF self-billing invoices, remittance advices, and tax summaries.
-
-
-
-- **[Kimai](https://github.com)**  
-
-  Self-hosted time-tracking web application enabling distributed contractors to log project hours in local currencies and export approved timesheets for payout.
-
-
-
-- **[ISO20022.js / php-sepa-xml](https://github.com)**  
-
-  Open-source ISO 20022 (`pain.001`) and SEPA Credit Transfer XML generators allowing finance teams to upload mass contractor payout batches directly to corporate banks.
-
-
-
-- **[n8n](https://github.com)**  
-
-  Workflow automation engine for connecting contractor onboarding forms, Wise/Stripe/bank payout APIs, Slack invoice approvals, and ERP journal syncs.
-
-
-
-- **[Budibase](https://github.com)** & **[Appsmith](https://github.com)**  
-
-  Open-source low-code internal app builders for creating self-service international contractor onboarding portals, bank-detail validators (IBAN/SWIFT), and invoice approval queues.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[ibantools](https://github.com)** and **[schwifty](https://github.com)** for programmatic validation of international IBAN, BIC/SWIFT, and national bank routing numbers before payout execution.
-
-- **[Paperless-ngx](https://github.com)** for OCR indexing and archiving signed contractor MSAs, W-8BEN/W-9 tax forms, and foreign tax residency certificates.
-
-- **[Beancount](https://github.com)** and **[hledger](https://github.com)** for plain-text, Git-versioned multi-currency accounting with exact FX cost-basis tracking.
-
-- **[Apache Superset](https://github.com)** and **[Metabase](https://github.com)** for tracking global contractor spend by country, FX spread costs, and 1099/withholding thresholds.
-
-- Many community **Wise API / Stripe Connect / Stablecoin (USDC)** open-source payout wrappers for automating programmatic cross-border disbursements.
-
-
+- **[Mojaloop](https://github.com/mojaloop/mojaloop)** [![GitHub stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)  
+  Open-source real-time interoperable payment switch designed for instant, low-cost cross-border and domestic clearing across financial institutions and mobile money wallets.
 
 **Frameworks for building custom systems**: Combine **Docassemble** (localized contracts & W-8/W-9 collection), **Budibase** (contractor portal & IBAN/SWIFT validation), **ERPNext / Odoo** (multi-currency AP & ISO 20022 batch files), **Formance Ledger** (wallet & FX accounting), and **n8n + Wise API** (automated payout execution) for a transparent, sovereign Cross-Border Contractor Payments stack.
 
+---
 
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit a PR with a short explanation.
 
-4. Submit PR with a short explanation.
+---
 
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-
 - Cross-border contractor payments are subject to strict tax, labor, and financial regulations—including worker misclassification laws, US IRS Form W-8BEN/W-9 & 1099-NEC reporting, cross-border withholding taxes (such as Indian TDS under Section 195), and OFAC/AML sanctions screening; always consult qualified international tax and employment counsel.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cross-Border-Contractor-Payments&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cross-Border-Contractor-Payments&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+Thank you for exploring **Awesome Cross-Border Contractor Payments**! 🙏  
+If you found this resource helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your finance, HR, or engineering team
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Sponsor%20on%20GitHub-ea4aaa?style=for-the-badge&logo=github-sponsors" alt="Sponsor on GitHub"/></a>
